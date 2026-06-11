@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Cart</title>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                Marvel<span style="color: blue;">Global</span>
+            </div>
+
+                        
+            <div class="Buy">
+                <a href="cart-page.html">
+                <button class="buy">🛒 <span style="color: rgb(255, 0, 0);" id="cart-count">0</span>
+                </button>
+                </a>
+            </div>
+        </nav>
+</header>
+       <div class="checkout-container">
+
+        <div class="checkout-grid">
+            <div class="checkout-boc">
+            <a href="cart-page.html" id="backBtn">Back→</a>
+            <p style="font-size: 20px; font-weight: bold;">Confirm your Order</p>
+            <h3 style="font-size: 25px; font-weight: bold;">Total to Pay: <span id="cart-total">₦0</span></h3>
+            
+            <label for="delivery">Delivery Address</label><br>
+            <input type="text" id="delivery" name="delivery-address" placeholder="Enter your full address" required>
+            <br>
+            <br>
+
+            <label for="card">Card Details</label><br>
+            <input type="tel" id="cardDet" name="card-details" placeholder="0000 0000 0000 0000" required maxlength="16">
+            <br>
+            <br>
+        </div>
+
+        <div class="imp-card">
+            <div class="input-grp">
+            <label for="expiry">Expiry Date</label><br>
+            <input type="year" id="expiry" name="expiry-date" placeholder="MM/YY" required maxlength="4">
+        </div>
+
+        <div class="input-grp">
+            <label for="cvv">CVV</label><br>
+            <input type="tel" id="cvv" name="cvv" required placeholder="CVV" maxlength="3">
+        </div>
+    </div>
+
+<div class="cnf-btn">
+    <a href="order-process.html">
+    <button onclick="confirmOrder()">Confirm & Pay</button>
+    </a>
+</div>
+
+
+
+ </div>
+ </div>
+ 
+
+
+
+
+
+
+
+    <script src="index.js"></script>
+</body>
+</html>
